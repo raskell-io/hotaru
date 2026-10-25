@@ -1,0 +1,18 @@
+# Hotaru
+
+> Simulated neuron cultures on a 60-electrode array play Pong in your browser, as in the DishBrain experiment.
+
+Hotaru (蛍, firefly) simulates thousands of spiking neurons growing on a 60-electrode array and wires two identical cultures to Pong, following the DishBrain protocol (Kagan et al. 2022). The cultures differ in one condition, and the page plays them side by side and plots their rallies over time. Feedback for hits and misses alone did not make them better. Input that goes quiet when the paddle moves toward the ball did, and the page shows it next to a control. A second page, the culture explorer, shows network bursts sweeping the dish and lets you stimulate electrodes yourself. It is for anyone curious about the DishBrain result and learning in neuron cultures. The simulation is written in Rust, compiled to WebAssembly, and runs in the browser on your own device. It is a simplified model of a culture, not a claim about real brains. MIT licence.
+
+## Links
+
+- [Pong experiment](https://hotaru.raskell.io/): two cultures, one condition apart, playing Pong side by side
+- [Culture explorer](https://hotaru.raskell.io/culture.html): a single culture on the array, with stimulation
+- [Source code](https://github.com/raskell-io/hotaru): Rust core, web page, and the headless experiments behind the published numbers
+- [Hotaru on raskell.io](https://raskell.io/apps/)
+- [Author: Raffael Schneider](https://raskell.io/about/)
+
+## Optional
+
+- [README with results and roadmap](https://github.com/raskell-io/hotaru#readme)
+- Reproduce the numbers locally with `make experiment ARGS="seeds=16 minutes=20 avoidance=1"`.

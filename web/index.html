@@ -4,13 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hotaru · can a dish of neurons learn Pong?</title>
-  <meta name="description" content="Two identical simulated neuron cultures play Pong through a 60-electrode array, one with a learning condition and one with a control. Watch whether their rallies diverge.">
+  <meta name="description" content="Two identical simulated neuron cultures play Pong through a 60-electrode array in your browser, one with a learning condition, one a control.">
+  <meta name="author" content="Raffael Schneider">
+  <link rel="canonical" href="https://hotaru.raskell.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hotaru · can a dish of neurons learn Pong?">
+  <meta property="og:description" content="Simulated neuron cultures on a 60-electrode array play Pong in your browser, as in the DishBrain experiment, next to a control.">
+  <meta property="og:url" content="https://hotaru.raskell.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt">
   <meta name="color-scheme" content="dark">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://hotaru.raskell.io/#app",
+        "name": "Hotaru",
+        "description": "Simulated neuron cultures on a 60-electrode array play Pong in your browser, as in the DishBrain experiment. Feedback for hits and misses alone did not make them better. Input that goes quiet when the paddle moves toward the ball did, and the page shows it next to a control.",
+        "url": "https://hotaru.raskell.io/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "codeRepository": "https://github.com/raskell-io/hotaru",
+        "sameAs": ["https://github.com/raskell-io/hotaru", "https://raskell.io/apps/"],
+        "inLanguage": "en",
+        "author": { "@type": "Person", "@id": "https://raskell.io/#person", "name": "Raffael Schneider", "url": "https://raskell.io/" },
+        "creator": { "@type": "Person", "@id": "https://raskell.io/#person", "name": "Raffael Schneider", "url": "https://raskell.io/" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://hotaru.raskell.io/#website",
+        "name": "Hotaru",
+        "url": "https://hotaru.raskell.io/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://raskell.io/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <nav class="nav">
@@ -194,7 +234,7 @@
   </main>
 
   <footer class="foot">
-    <span>Hotaru is a <a href="https://raskell.io">raskell.io</a> simulation · MIT</span>
+    <span>Hotaru is a <a href="https://raskell.io/" rel="author">raskell.io</a> simulation by Raffael Schneider · MIT</span>
     <span>This is a simplified model of a culture, not a claim about real brains.</span>
   </footer>
 
