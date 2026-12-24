@@ -1,6 +1,8 @@
-<p align="center"><img src="web/favicon.svg" alt="" width="72"></p>
-
-<h1 align="center">Hotaru <sub>蛍</sub></h1>
+<p align="center">
+  <a href="https://hotaru.raskell.io">
+    <img src=".github/assets/banner.png" alt="Hotaru, a simulation: Can a dish of neurons learn Pong?" width="100%">
+  </a>
+</p>
 
 <p align="center"><b>A neuron culture on a multi-electrode array, simulated in your browser. Can it learn Pong?</b></p>
 
